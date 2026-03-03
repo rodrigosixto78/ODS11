@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 11: Ciudades y Comunidades Sostenibles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --ods-color: #fd9d24; /* Color oficial ODS 11 */
+            --bg-container: #fff9f0;
+            --border-container: #f59e0b;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f4f6;
+            scroll-behavior: smooth;
+        }
+
+        .custom-container {
+            background-color: var(--bg-container);
+            border: 3px solid var(--border-container);
+            padding: 2rem;
+            margin: 1.5rem 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link:hover {
+            background-color: var(--ods-color);
+            color: white;
+        }
+
+        .active-page {
+            border-bottom: 4px solid var(--ods-color);
+            font-weight: bold;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            display: block;
+            border: 1px solid #ddd;
+        }
+
+        .infographic-box {
+            background: white;
+            border: 2px dashed var(--ods-color);
+            padding: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Menú Principal -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold text-amber-600 mb-4 md:mb-0">ODS 11: Ciudades Sostenibles</h1>
+            <nav id="main-nav" class="flex flex-wrap gap-4">
+                <!-- El menú cambia dinámicamente según la página activa -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- SECCIÓN INDEX: INTRODUCCIÓN Y METAS -->
+        <div id="page-index">
+            <div class="custom-container">
+                <h2 class="text-3xl font-bold mb-4">Introducción al ODS 11</h2>
+                <p class="text-lg text-gray-700">
+                    Lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles. 
+                    En un mundo cada vez más urbanizado, el futuro del desarrollo depende de cómo gestionemos el crecimiento de nuestras urbes.
+                </p>
+            </div>
+
+            <!-- Contenedor 1: Menú Interno Index -->
+            <div id="index-el0" class="custom-container">
+                <h3 class="font-bold mb-2">Navegación Interna - Página Principal</h3>
+                <ul class="flex flex-wrap gap-4 text-sm">
+                    <li><a href="#index-el1" class="text-amber-700 underline">Elemento 1: Fotografía</a></li>
+                    <li><a href="#index-el2" class="text-amber-700 underline">Elemento 2: Metas</a></li>
+                    <li><a href="#index-el3" class="text-amber-700 underline">Elemento 3: Saber Más</a></li>
+                    <li><a href="#index-el4" class="text-amber-700 underline">Elemento 4: Infografía</a></li>
+                    <li><button onclick="showPage('secundaria')" class="font-bold text-blue-600">Ir a Datos Destacables →</button></li>
+                </ul>
+            </div>
+
+            <!-- Elemento 1: Imagen Fotográfica -->
+            <div id="index-el1" class="custom-container">
+                <h3 class="text-xl font-bold mb-4">Vivienda y Urbanismo</h3>
+                <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de una ciudad moderna con edificios sostenibles]">
+                <p class="mt-2 italic text-gray-600 text-center text-sm">Vista aérea de una infraestructura urbana planificada y accesible.</p>
+            </div>
+
+            <!-- Elemento 2: Texto Metas con imágenes -->
+            <div id="index-el2" class="custom-container">
+                <h3 class="text-2xl font-bold mb-4">Objetivos y Metas Clave</h3>
+                <p class="mb-4 text-gray-700">
+                    Para 2030, el ODS 11 se propone asegurar el acceso de todas las personas a viviendas y servicios básicos adecuados, seguros y asequibles, y mejorar los barrios marginales.
+                </p>
+                
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de un autobús de transporte público moderno]">
+                
+                <h4 class="text-lg font-semibold mt-4 text-amber-700">Transporte Sostenible</h4>
+                <p class="mb-4 text-gray-700">
+                    Proporcionar acceso a sistemas de transporte seguros, asequibles y accesibles para todos, prestando especial atención a las necesidades de las personas en situación de vulnerabilidad, las mujeres, los niños, las personas con discapacidad y las personas de edad.
+                </p>
+                
+                <img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de un parque público lleno de árboles]">
+                
+                <h4 class="text-lg font-semibold mt-4 text-amber-700">Zonas Verdes y Espacios Públicos</h4>
+                <p class="text-gray-700">
+                    Proporcionar acceso universal a zonas verdes y espacios públicos seguros, inclusivos y accesibles, en particular para las mujeres y los niños, las personas de edad y las personas con discapacidad.
+                </p>
+            </div>
+
+            <!-- Elemento 3: Lista de puntos y links -->
+            <div id="index-el3" class="custom-container">
+                <h3 class="text-xl font-bold mb-4">Recursos para profundizar</h3>
+                <ul class="list-disc ml-6 space-y-2 text-gray-700">
+                    <li>Urbanización sostenible y gestión integral de residuos.</li>
+                    <li>Planificación participativa y humana de los asentamientos.</li>
+                    <li>Protección del patrimonio cultural y natural del mundo.</li>
+                </ul>
+                <div class="mt-6 p-4 bg-white rounded border border-gray-200">
+                    <p class="font-bold mb-2">Saber más:</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="https://www.un.org/sustainabledevelopment/es/cities/" target="_blank" class="text-blue-500 hover:underline">Naciones Unidas - ODS 11</a>
+                        <a href="https://es.unesco.org/themes/ciudades-sostenibles" target="_blank" class="text-blue-500 hover:underline">UNESCO: Ciudades del Futuro</a>
+                        <a href="https://habitat3.org/" target="_blank" class="text-blue-500 hover:underline">Hábitat III - Nueva Agenda Urbana</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Elemento 4: Infografía -->
+            <div id="index-el4" class="custom-container">
+                <h3 class="text-xl font-bold mb-4">Infografía: El Impacto de las Ciudades</h3>
+                <div class="infographic-box rounded-lg">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="p-4 bg-amber-100 rounded">
+                            <span class="text-4xl block mb-2">🏙️</span>
+                            <p class="font-bold">55%</p>
+                            <p class="text-xs">De la población mundial vive en ciudades hoy.</p>
+                        </div>
+                        <div class="p-4 bg-amber-100 rounded">
+                            <span class="text-4xl block mb-2">🌱</span>
+                            <p class="font-bold">70%</p>
+                            <p class="text-xs">De las emisiones de carbono provienen de áreas urbanas.</p>
+                        </div>
+                        <div class="p-4 bg-amber-100 rounded">
+                            <span class="text-4xl block mb-2">💰</span>
+                            <p class="font-bold">80%</p>
+                            <p class="text-xs">Del PIB mundial se genera en las ciudades.</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-amber-50 border border-amber-200 rounded">
+                        <a href="https://www.un.org/sustainabledevelopment/wp-content/uploads/sites/3/2024/01/2309739_S_SDG_2023_infographics_11-11.pdf" target="_blank" class="inline-flex items-center px-4 py-2 bg-amber-600 text-white rounded hover:bg-amber-700 transition-colors">
+                            Ver Infografía Oficial ODS 11 (PDF)
+                        </a>
+                        <p class="text-xs mt-2 text-gray-500 italic">Enlace a documento oficial de las Naciones Unidas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN SECUNDARIA: DATOS DESTACABLES -->
+        <div id="page-secundaria" class="hidden">
+            <div class="custom-container">
+                <h2 class="text-3xl font-bold mb-4">Datos Destacables del ODS 11</h2>
+                <p class="text-lg text-gray-700">
+                    Estadísticas y realidades críticas que impulsan la necesidad de actuar sobre nuestras ciudades de manera urgente.
+                </p>
+            </div>
+
+            <!-- Contenedor 1: Menú Interno Secundaria -->
+            <div id="sec-el0" class="custom-container">
+                <h3 class="font-bold mb-2">Navegación Interna - Datos Destacables</h3>
+                <ul class="flex flex-wrap gap-4 text-sm">
+                    <li><a href="#sec-el1" class="text-amber-700 underline">Elemento 1: Fotografía Real</a></li>
+                    <li><a href="#sec-el2" class="text-amber-700 underline">Elemento 2: Estadísticas</a></li>
+                    <li><a href="#sec-el3" class="text-amber-700 underline">Elemento 3: Noticias</a></li>
+                    <li><a href="#sec-el4" class="text-amber-700 underline">Elemento 4: Vídeo Informativo</a></li>
+                    <li><button onclick="showPage('index')" class="font-bold text-blue-600">← Volver a Página Principal</button></li>
+                </ul>
+            </div>
+
+            <!-- Elemento 1: Fotografía Diferente -->
+            <div id="sec-el1" class="custom-container">
+                <h3 class="text-xl font-bold mb-4">Contaminación y Calidad del Aire</h3>
+                <img src="https://images.unsplash.com/photo-1545127398-14699f92334b?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de contaminación atmosférica en una gran metrópolis]">
+                <p class="mt-2 italic text-gray-600 text-center text-sm">El 90% de los habitantes de las ciudades respiran aire contaminado.</p>
+            </div>
+
+            <!-- Elemento 2: Texto de datos con imágenes -->
+            <div id="sec-el2" class="custom-container">
+                <h3 class="text-2xl font-bold mb-4">Realidades Globales</h3>
+                <p class="mb-4 text-gray-700">
+                    Más de 1.000 millones de personas viven actualmente en barrios marginales o asentamientos informales sin servicios básicos.
+                </p>
+                
+                <img src="https://images.unsplash.com/photo-1534229011660-ad4cca3c4a80?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de gestión de residuos y basura]">
+                
+                <h4 class="text-lg font-semibold mt-4 text-amber-700">Gestión de Residuos</h4>
+                <p class="mb-4 text-gray-700">
+                    Solo la mitad de la población urbana mundial tiene acceso conveniente al transporte público. El manejo de desechos sólidos sigue siendo un reto crítico para la salud pública.
+                </p>
+                
+                <img src="https://images.unsplash.com/photo-1547628641-ec2098ec5812?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de resiliencia ante inundaciones]">
+                
+                <h4 class="text-lg font-semibold mt-4 text-amber-700">Resiliencia y Clima</h4>
+                <p class="text-gray-700">
+                    Las ciudades ocupan solo el 3% de la tierra firme, pero consumen hasta el 80% de la energía y producen el 75% de las emisiones de carbono.
+                </p>
+            </div>
+
+            <!-- Elemento 3: Lista de puntos con links a noticias -->
+            <div id="sec-el3" class="custom-container">
+                <h3 class="text-xl font-bold mb-4">Actualidad y Noticias</h3>
+                <ul class="list-disc ml-6 space-y-2 text-gray-700">
+                    <li>Inversión masiva en infraestructuras verdes en ciudades costeras.</li>
+                    <li>Nuevas tecnologías de sensores para medir el smog en tiempo real.</li>
+                    <li>Planes de peatonalización de centros históricos en América Latina.</li>
+                </ul>
+                <div class="mt-6 p-4 bg-white rounded border border-gray-200">
+                    <p class="font-bold mb-2">Noticias destacadas:</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="https://elpais.com/noticias/urbanismo/" target="_blank" class="text-blue-500 hover:underline">El País - Actualidad Urbana</a>
+                        <a href="https://www.efe.com/efe/espana/sociedad/6" target="_blank" class="text-blue-500 hover:underline">EFE: Sostenibilidad</a>
+                        <a href="https://es.news.un.org/es/tags/ciudades" target="_blank" class="text-blue-500 hover:underline">ONU Noticias - Ciudades</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Elemento 4: Vídeo -->
+            <div id="sec-el4" class="custom-container">
+                <h3 class="text-xl font-bold mb-4 text-center">Vídeo: Ciudades Sostenibles (Niños)</h3>
+                <div class="aspect-video bg-black rounded overflow-hidden relative shadow-lg">
+                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/hx313dqkwZA" title="ODS 11 Niños" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <p class="mt-4 text-sm text-gray-500 text-center italic">Video educativo sobre la importancia de mejorar nuestras comunidades.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="font-bold text-amber-500">ODS 11 - Agenda 2030</p>
+            <p class="text-sm text-gray-400 mt-2">Ciudades y Comunidades Sostenibles</p>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const indexPage = document.getElementById('page-index');
+            const secundariaPage = document.getElementById('page-secundaria');
+
+            if (pageId === 'index') {
+                indexPage.classList.remove('hidden');
+                secundariaPage.classList.add('hidden');
+                updateNav('index');
+                window.scrollTo(0,0);
+            } else {
+                indexPage.classList.add('hidden');
+                secundariaPage.classList.remove('hidden');
+                updateNav('secundaria');
+                window.scrollTo(0,0);
+            }
+        }
+
+        function updateNav(page) {
+            const nav = document.getElementById('main-nav');
+            const isIndex = page === 'index';
+            
+            nav.innerHTML = `
+                <a href="javascript:void(0)" onclick="showPage('index')" class="nav-link ${isIndex ? 'active-page' : ''}">Página Index</a>
+                <a href="javascript:void(0)" onclick="showPage('secundaria')" class="nav-link ${!isIndex ? 'active-page' : ''}">Página Secundaria</a>
+                <a href="#${isIndex ? 'index-el1' : 'sec-el1'}" class="nav-link">Elemento 1</a>
+                <a href="#${isIndex ? 'index-el2' : 'sec-el2'}" class="nav-link">Elemento 2</a>
+                <a href="#${isIndex ? 'index-el3' : 'sec-el3'}" class="nav-link">Elemento 3</a>
+                <a href="#${isIndex ? 'index-el4' : 'sec-el4'}" class="nav-link">Elemento 4</a>
+            `;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            showPage('index');
+        });
+    </script>
+</body>
+</html>
